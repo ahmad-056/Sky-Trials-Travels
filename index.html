@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyTrails Travels</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial, sans-serif; color:#333; }
+
+/* Replaced Navbar CSS (matched with previous simple navbar) */
+.nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1a2a3a;
+    padding:12px 24px;
+    font-family:Arial, sans-serif;
+}
+.brand {
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+}
+.menu a {
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-size:15px;
+}
+.menu a:hover {
+    color:#ff6b6b;
+}
+
+.hero {
+    background:linear-gradient(#0006,#0006),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e") center/cover;
+    color:white; text-align:center; padding:120px 20px;
+}
+.hero h1 { font-size:40px; margin-bottom:15px; }
+
+.btn {
+    display:inline-block; background:#f39c12; color:white;
+    padding:12px 22px; margin-top:20px; text-decoration:none;
+    border-radius:5px;
+}
+
+section { padding:45px 6%; text-align:center; }
+.about { background:#f3f6f9; }
+.about p { max-width:900px; margin:15px auto; line-height:1.7; }
+
+.places {
+    display:flex; justify-content:center; flex-wrap:wrap; gap:20px;
+}
+.card {
+    width:230px; background:white; border-radius:8px;
+    overflow:hidden; box-shadow:0 2px 8px #ccc;
+}
+.card img { width:100%; height:150px; object-fit:cover; }
+.card h3 { padding:15px; }
+
+footer { background:#1a2a3a; color:white; text-align:center; padding:22px; }
+
+@media(max-width:600px) {
+    .nav { flex-direction:column; gap:10px; padding:12px 16px; }
+    .menu a { margin:0 8px; }
+    .hero h1 { font-size:30px; }
+}
+</style>
+</head>
+
+<body>
+<!-- Replaced Navbar HTML -->
+<nav class="nav">
+    <a href="index.html" class="brand">Sky Trails Travels</a>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="destination.html">Places</a>
+        <a href="policies.html">Rules</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Discover the World</h1>
+    <p>Explore beautiful destinations with Skytrails Travels.</p>
+    <a href="destination.html" class="btn">Explore Now</a>
+</div>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>Welcome to Skytrails Travels, where every journey begins with a dream and ends with unforgettable memories. We are dedicated to making travel enjoyable, comfortable and affordable through carefully planned tour experiences.</p>
+    <p>From breathtaking mountain valleys and peaceful lakes to fascinating historical destinations, we offer exciting travel opportunities for individuals, families and groups. Our aim is to help travellers explore new places and experience different cultures.</p>
+    <p>We believe that a great travel experience is built on comfort, reliability, affordability and customer satisfaction. We focus on suitable tour packages and helpful travel guidance to make every trip memorable.</p>
+    <p>Choose Skytrails Travels and let us be a part of your next adventure!</p>
+</section>
+
+<section>
+    <h2>Popular Destinations</h2>
+    <br>
+    <div class="places">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1486911278844-a81c5267e227" alt="Hunza Valley">
+            <h3>Hunza Valley</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Skardu">
+            <h3>Skardu</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Swat Valley">
+            <h3>Swat Valley</h3>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b" alt="Naran Kaghan">
+            <h3>Naran Kaghan</h3>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Skytrails Travels | Explore the World</p>
+    <p>info@skytrailtravels.com</p>
+</footer>
+</body>
+</html>

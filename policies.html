@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Policies - Sky Trails Travels</title>
+
+<style>
+body {
+    background-color: silver;
+    font-family: Georgia;
+    margin: 0;
+    padding: 0;
+}
+
+.box {
+    width: 90%;
+    max-width: 1000px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a2a3a;
+    padding: 12px 24px;
+    font-family: Arial, sans-serif;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #ff6b6b;
+}
+
+h1 {
+    color: blue;
+    font-size: 30px;
+    font-family: Cambria;
+    font-weight: bold;
+    padding: 10px;
+    margin: 0;
+    background-image: url("https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1200");
+    background-size: cover;
+    background-position: center;
+}
+
+h1 span {
+    color: gold;
+}
+
+h2 span {
+    color: midnightblue;
+    font-size: 50px;
+}
+
+p {
+    color: #333333;
+    font-size: 16px;
+    font-family: Arial;
+    margin: 15px;
+}
+
+.contents {
+    background-color: white;
+    padding: 5px;
+    margin: 10px 30px;
+    color: #064477;
+}
+
+.contents a {
+    color: #064477;
+    text-decoration: none;
+}
+
+.contents ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-flow: row;
+    gap: 5px 5px;
+    margin: 1px 50px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: beige;
+    margin: 1px 20px;
+}
+
+.policy-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 20px;
+}
+
+.policy-icon {
+    width: 15%;
+    text-align: center;
+    color: #064477;
+}
+
+.policy-text {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.policy-card img {
+    width: 25%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+footer {
+    background-color: midnightblue;
+    color: aliceblue;
+    padding: 10px;
+    font-family: Cambria;
+    font-size: medium;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p, li {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .contents {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    .contents ul {
+        grid-template-columns: repeat(2, 1fr);
+        padding-left: 20px;
+        margin: 0;
+    }
+
+    .contents li {
+        font-size: 13px;
+        margin-bottom: 10px;
+        overflow-wrap: break-word;
+    }
+
+    .policy-card {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 10px 0;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .policy-text {
+        min-width: 0;
+        padding-left: 5px;
+    }
+
+    .policy-card img {
+        max-width: 30%;
+        height: 90px;
+        object-fit: cover;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="nav">
+    <a href="index.html" class="brand">Sky Trails Travels</a>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="destination.html">Places</a>
+        <a href="policies.html">Rules</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<h1>Travel Policies & <span>Guidelines</span></h1>
+
+<p>Please read these rules and conditions before making a booking.</p>
+
+<section class="contents">
+    <h2>Contents</h2>
+
+    <ul class="contents-list">
+        <li><a href="#introduction">Introduction to Our Policies</a></li>
+        <li><a href="#booking">Booking Policy</a></li>
+        <li><a href="#payment">Payment Policy</a></li>
+        <li><a href="#cancellation">Cancellation Policy</a></li>
+        <li><a href="#documents">Travel Documents Policy</a></li>
+        <li><a href="#responsibilities">Customer Responsibilities</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#terms">Terms and Conditions</a></li>
+    </ul>
+</section>
+
+<!-- 1. Introduction -->
+
+<section class="policy-card" id="introduction">
+    <div class="policy-text">
+        <h2>&#128220; 1. Introduction to Our Policies</h2>
+
+        <p>
+            At Sky Trails Travels, our policies are made to keep
+            our travel services clear, fair and reliable.
+            Please read them before making a booking.
+        </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500"
+         alt="Introduction">
+</section>
+
+<!-- 2. Booking Policy -->
+
+<section class="policy-card" id="booking">
+    <div class="policy-text">
+        <h2>&#128197; 2. Booking Policy</h2>
+
+        <ul>
+            <li>Customers must provide correct and complete personal information.</li>
+            <li>Bookings are subject to availability.</li>
+            <li>A booking is confirmed only after the required payment and confirmation process.</li>
+        </ul>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500"
+         alt="Booking">
+</section>
+
+<!-- 3. Payment Policy -->
+
+<section class="policy-card" id="payment">
+    <div class="policy-text">
+        <h2>&#128179; 3. Payment Policy</h2>
+
+        <ul>
+            <li>Customers must pay according to the selected package.</li>
+            <li>Payment deadlines must be followed.</li>
+            <li>Any additional charges should be communicated before confirmation.</li>
+        </ul>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500"
+         alt="Payment">
+</section>
+
+<!-- 4. Cancellation Policy -->
+
+<section class="policy-card" id="cancellation">
+    <div class="policy-text">
+        <h2>&#10060; 4. Cancellation Policy</h2>
+
+        <ul>
+            <li>Customers should inform the agency if they wish to cancel.</li>
+            <li>Cancellation charges may apply.</li>
+            <li>Refund eligibility and timing depend on the airline, hotel, supplier and package conditions.</li>
+        </ul>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=500"
+         alt="Cancellation">
+</section>
+
+<!-- 5. Travel Documents Policy -->
+
+<section class="policy-card" id="documents">
+    <div class="policy-text">
+        <h2>&#128216; 5. Travel Documents Policy</h2>
+
+        <ul>
+            <li>A valid passport is generally required for international travel.</li>
+            <li>Travellers are responsible for checking and obtaining required visas and permits.</li>
+            <li>Travellers must follow the destination country's immigration and entry rules.</li>
+        </ul>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+         alt="Travel Documents">
+</section>
+
+<!-- 6. Customer Responsibilities -->
+
+<section class="policy-card" id="responsibilities">
+    <div class="policy-text">
+        <h2>&#128101; 6. Customer Responsibilities</h2>
+
+        <ul>
+            <li>Follow airline and airport instructions.</li>
+            <li>Arrive at the airport on time.</li>
+            <li>Respect local laws and traditions.</li>
+            <li>Keep personal travel documents safe.</li>
+        </ul>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=500"
+         alt="Customer Responsibilities">
+</section>
+
+<!-- 7. Privacy Policy -->
+
+<section class="policy-card" id="privacy">
+    <div class="policy-text">
+        <h2>&#128274; 7. Privacy Policy</h2>
+
+        <p>
+            Customer information should be handled confidentially
+            and used only for legitimate booking and travel-related
+            purposes. It should not be shared without an appropriate
+            reason or permission, subject to applicable requirements.
+        </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=500"
+         alt="Privacy">
+</section>
+
+<!-- 8. Terms and Conditions -->
+
+<section class="policy-card" id="terms">
+    <div class="policy-text">
+        <h2>&#128209; 8. Terms and Conditions</h2>
+
+        <p>
+            By booking a tour package with Sky Trails Travels,
+            customers agree to follow the agency's booking policies,
+            payment conditions and travel guidelines.
+        </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500"
+         alt="Terms and Conditions">
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <b>&#9992; Sky Trails Travels</b>
+        </div>
+
+        <div class="footer-section">
+            © 2026 Sky Trails Travels. All Rights Reserved.
+        </div>
+
+        <div class="footer-section">
+            Home | Places | Policies | Contact & Apply
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
