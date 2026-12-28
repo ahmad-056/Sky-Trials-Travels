@@ -18,7 +18,7 @@
             color: #333;
         }
 
-    .nav {
+  .nav {
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -170,7 +170,13 @@
         .btn:hover {
             background-color: #005f8d;
         }
+        @media(max-width:600px) {
+    .nav { flex-direction:column; gap:10px; padding:12px 16px; }
+    .menu a { margin:0 8px; }
+    .hero h1 { font-size:30px; }
+}
     </style>
+
 </head>
 <body>
 
@@ -183,6 +189,7 @@
         <a href="contact.html">Contact</a>
     </div>
 </nav>
+
 
     <!-- Destinations Section -->
     <section id="places" class="destinations-section">
